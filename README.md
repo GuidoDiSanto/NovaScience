@@ -28,26 +28,11 @@ The project combines:
 
 ## System Architecture
 
-The newsroom is structured as a modular architecture in which specialized AI agents collaborate throughout the editorial pipeline.
+Nova Science is organized as a modular multi-agent newsroom in which specialized AI components collaborate across the full editorial workflow, from source retrieval to article generation, review, visual production, social adaptation, and publication.
 
-Each agent performs a specific task, contributing to the production, evaluation, and distribution of scientific content.
+The diagram below shows the production pipeline used to generate a web article and its associated social media content.
 
-```mermaid
-flowchart TD
-    A[Editorial Planner] --> B[Web Search Agent]
-    B --> C[Writer Agent]
-    C --> D[Editorial Audit]
-    D -->|Revision required| C
-    D -->|Approved| E[Designer Agent]
-    E --> F[Social Media Manager]
-    F --> G[Social Media Audit]
-    G -->|Revision required| F
-    G -->|Approved| H[Social Media Designer]
-    H --> I[Publisher]
-    I --> J[Synthetic Readers]
-    J --> K[Feedback Analysis]
-    K --> A
-```
+![Editorial pipeline](assets/editorial_pipeline.png)
 
 ## Multi-Agent Workflow
 
