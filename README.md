@@ -142,16 +142,6 @@ Content is adapted according to the characteristics and communication requiremen
 | SQLite | Synthetic reader data management |
 | REST APIs | Integration with external services |
 
-## Research Objectives
-
-The project investigates several research questions related to autonomous AI systems:
-
-- How can specialized LLM agents collaborate to perform complex editorial tasks?
-- How can retrieval mechanisms improve the reliability of AI-generated content?
-- Can synthetic personas provide meaningful feedback for autonomous systems?
-- Can iterative feedback improve content quality and editorial decisions?
-- How can autonomous agents adapt content to heterogeneous audiences and publishing platforms?
-
 ## My Contribution
 
 My work focused on the design, development, and experimental evaluation of the autonomous newsroom, including:
