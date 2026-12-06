@@ -9,6 +9,7 @@ Developed as part of my MSc thesis in Physics at the University of Milan, in col
 
 **Live Newsroom:** [Nova Science](https://newsroom.compai.team/r/nova-science)
 
+![Editorial pipeline](assets/screenshot.png)
 ---
 
 ## Project Overview
