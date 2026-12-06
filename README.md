@@ -32,7 +32,7 @@ Nova Science is organized as a modular multi-agent newsroom in which specialized
 
 The diagram below shows the production pipeline used to generate a web article and its associated social media content.
 
-![Editorial pipeline](assets/editorial_pipeline.png)
+![Editorial pipeline](assets/schema.png)
 
 ## Multi-Agent Workflow
 
