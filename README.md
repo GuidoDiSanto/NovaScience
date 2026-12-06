@@ -90,14 +90,7 @@ The newsroom operates through successive editorial iterations.
 
 Each iteration generates a set of publications that are subsequently evaluated by synthetic readers. The resulting feedback is collected and analyzed to inform future editorial decisions.
 
-```mermaid
-flowchart LR
-    A[Content Generation] --> B[Publication]
-    B --> C[Reader Evaluation]
-    C --> D[Feedback Aggregation]
-    D --> E[Editorial Strategy Update]
-    E --> A
-```
+![Editorial pipeline](assets/schema2.png)
 
 The objective is to investigate whether structured feedback can improve the system's editorial performance over time.
 
